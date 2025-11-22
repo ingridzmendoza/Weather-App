@@ -23,6 +23,7 @@ class _ClimaCarouselViewState extends State<ClimaCarouselView> {
     switch (simbolo) {
       case 0:
         return WeatherIcons.na;
+
       case 1:
         return WeatherIcons.day_sunny;
       case 2:
@@ -31,31 +32,82 @@ class _ClimaCarouselViewState extends State<ClimaCarouselView> {
         return WeatherIcons.day_cloudy;
       case 4:
         return WeatherIcons.cloud;
+
+      case 5:
+        return WeatherIcons.rain;
+      case 6:
+        return WeatherIcons.showers;
+      case 7:
+        return WeatherIcons.storm_showers;
+      case 8:
+        return WeatherIcons.thunderstorm;
+
+      case 9:
+        return WeatherIcons.fog;
+
+      case 10:
+        return WeatherIcons.strong_wind;
+
+      case 11:
+        return WeatherIcons.snow;
+      case 12:
+        return WeatherIcons.snowflake_cold;
+
       case 101:
         return WeatherIcons.night_clear;
       case 102:
-        return WeatherIcons.night_alt_cloudy_gusts;
+        return WeatherIcons.night_alt_partly_cloudy;
       case 103:
         return WeatherIcons.night_partly_cloudy;
       case 104:
         return WeatherIcons.night_cloudy;
+
+      case 105:
+        return WeatherIcons.night_alt_rain;
+      case 106:
+        return WeatherIcons.night_alt_showers;
+      case 107:
+        return WeatherIcons.night_alt_storm_showers;
+
       default:
         return WeatherIcons.na;
     }
   }
+
   String _obtenerDescripcionClima(int simbolo) {
     switch (simbolo) {
       case 0:
-         return 'Sin datos';
+        return 'Sin datos';
 
       case 1:
         return 'Despejado';
       case 2:
         return 'Mayormente despejado';
       case 3:
-        return 'Parcialmente Nublado';
+        return 'Parcialmente nublado';
       case 4:
         return 'Nublado';
+
+      case 5:
+        return 'Lluvia';
+      case 6:
+        return 'Llovizna';
+      case 7:
+        return 'Chubascos fuertes';
+      case 8:
+        return 'Tormenta eléctrica';
+
+      case 9:
+        return 'Neblina';
+
+      case 10:
+        return 'Vientos fuertes';
+
+      case 11:
+        return 'Nevando'; 
+      case 12:
+        return 'Temperaturas muy frías';
+
       case 101:
         return 'Despejado (noche)';
       case 102:
@@ -64,10 +116,19 @@ class _ClimaCarouselViewState extends State<ClimaCarouselView> {
         return 'Parcialmente nublado (noche)';
       case 104:
         return 'Nublado (noche)';
+
+      case 105:
+        return 'Lluvia (noche)';
+      case 106:
+        return 'Llovizna (noche)';
+      case 107:
+        return 'Tormenta eléctrica (noche)';
+
       default:
         return 'Desconocido';
     }
   }
+
   String  _formatearHora(String? timestamp) {
       if (timestamp == null || timestamp.isEmpty) return 'Desconocido';
       try {
